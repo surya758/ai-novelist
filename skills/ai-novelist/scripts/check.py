@@ -135,7 +135,9 @@ def sentences(text):
 
 
 def words(text):
-    return re.findall(r"[A-Za-z\u00c0-\u024f]+(?:['\u2019][A-Za-z]+)?", text)
+    # letters of any alphabet; a run of Chinese or Japanese characters counts as one
+    # token, so word-based counts mean little for those languages
+    return re.findall(r"[^\W\d_]+(?:['\u2019][^\W\d_]+)?", text)
 
 
 def count(pattern, text):

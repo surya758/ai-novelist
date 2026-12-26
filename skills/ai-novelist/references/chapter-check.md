@@ -60,6 +60,6 @@ What it cannot see: threes, sentences that all end the same way, stacked similes
 
 It reads `chapters/*.md`, taking the chapter number from the start of each file name (`012 The Ferry.md`). Paragraphs are separated by a blank line.
 
-It is built for English. For another language add `--lang other`: it then reports only length, paragraph sizes and, where words are separated by spaces, repeated phrases.
+It is built for English. For another language add `--lang other`: it then reports only length, paragraph sizes and, in languages that put spaces between words, repeated phrases. For Chinese and Japanese it gives sizes only.
 
 The counts are prompts to reread, not verdicts. A chapter can pass every count and still be dull, and one flagged line may be exactly right for its scene.

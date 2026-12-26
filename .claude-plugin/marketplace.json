@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-novelist",
+  "owner": {
+    "name": "surya758",
+    "url": "https://github.com/surya758"
+  },
+  "description": "Install ai-novelist as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "ai-novelist",
+      "source": "./",
+      "description": "Plan, write and check long novels with an AI model: asks before it writes, keeps one settings file per novel, and checks every chapter for broken facts and machine-sounding prose.",
+      "license": "MIT",
+      "keywords": ["writing", "fiction", "novel", "web-novel", "editing"]
+    }
+  ]
+}

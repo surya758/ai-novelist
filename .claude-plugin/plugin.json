@@ -1,0 +1,12 @@
+{
+  "name": "ai-novelist",
+  "description": "Plan, write and check long novels with an AI model: asks before it writes, keeps one settings file per novel, and checks every chapter for broken facts and machine-sounding prose.",
+  "author": {
+    "name": "surya758",
+    "url": "https://github.com/surya758"
+  },
+  "homepage": "https://github.com/surya758/ai-novelist",
+  "repository": "https://github.com/surya758/ai-novelist",
+  "license": "MIT",
+  "keywords": ["writing", "fiction", "novel", "web-novel", "editing"]
+}

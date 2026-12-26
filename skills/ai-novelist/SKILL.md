@@ -8,7 +8,7 @@ description: Plan, write, continue and check long novels and web serials so they
 A working method for writing a long novel with an AI model. It came out of many full-length novels and the corrections their author had to give again and again. It does three things:
 
 1. **Asks before it writes.** The costliest rewrites come from something assumed instead of asked.
-2. **Keeps one settings file per novel,** so a rule given in chapter 3 still holds in chapter 300 and in a new session.
+2. **Keeps one settings file per novel,** so a rule given in chapter 3 can still be followed at chapter 300 and in a new session.
 3. **Checks every chapter** for broken facts and for the habits that make prose read as machine-written.
 
 It holds no story, character or plot. Those belong to the user and live in the novel's own folder.
@@ -24,7 +24,7 @@ It holds no story, character or plot. Those belong to the user and live in the n
 
 If the folder already has a `_SETTINGS.md` or chapters, it is not a new novel: do not interview again, read its settings.
 
-If the user has chapters but no `_SETTINGS.md`, read a few chapters, fill in the template from what the text shows, list what you could not tell under "Still open", and ask the user to confirm it.
+If the user has chapters but no `_SETTINGS.md`, read the chapters (all of them if they fit, otherwise the first few and the latest few), fill in the template from what the text shows, list what you could not tell under "Still open", and ask the user to confirm it.
 
 ## The novel's folder
 
