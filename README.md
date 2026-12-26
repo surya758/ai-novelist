@@ -18,7 +18,7 @@ It contains no story, character or plot, and no guidance for explicit content.
 **Claude Code.** Copy the skill folder into your skills directory:
 
 ```bash
-git clone https://github.com/<your-account>/ai-novelist.git
+git clone https://github.com/surya758/ai-novelist.git
 ```
 
 ```bash
