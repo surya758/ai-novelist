@@ -12,7 +12,7 @@ Do it after the chapter is drafted and before the fact check. It edits a finishe
 - **Lose nothing:** events, order, who knows what, foreshadowing and each character's voice stay as they were.
 - **Leave a passage that already reads well.** The aim is not to change every sentence.
 - **Do not trade one tell for another.** Cutting "a breath she didn't know she was holding" and writing "her lungs finally remembered their job" is the same fault in a new coat. Say the plain thing or cut the line.
-- A humanizer skill, if one is installed and made for fiction, may be used for this pass. It is optional. The novel's settings win where they disagree, and it must not flatten a character's deliberate way of speaking.
+- The [humanizer](https://github.com/blader/humanizer) skill, if it is installed, may be used for this pass. It is optional, and it is made for prose in general: take its sentence-level fixes and keep the fiction rules in this file. The novel's settings win where they disagree, and it must not flatten a character's deliberate way of speaking.
 
 ## 1. Sentence shapes
 

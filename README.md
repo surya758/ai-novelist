@@ -80,7 +80,12 @@ It needs Python 3 and nothing else, and it changes no files. It is built for Eng
 
 ## Other skills that fit with it
 
-A dedicated humanizer skill can do the natural-language pass. For Chinese, [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) is a good one. The novel's own settings win where the two disagree.
+A dedicated humanizer skill can do the natural-language pass after a chapter is drafted:
+
+- **English:** [humanizer](https://github.com/blader/humanizer)
+- **Chinese:** [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
+
+Both are optional and installed separately. They are made for prose in general, so the novel's own settings win where the two disagree, and a character's deliberate way of speaking is left alone.
 
 ## How it was tested
 

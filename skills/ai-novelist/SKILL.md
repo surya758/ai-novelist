@@ -88,7 +88,7 @@ The structure rules are the same in every language. The prose mistakes are not: 
 - The novel's language is asked in the interview and written in `_SETTINGS.md`.
 - If `references/languages/` has a file for it, that file is always on.
 - If it has none, say so. Apply [references/prose-rules.md](references/prose-rules.md), and each time the user points at a phrase that sounds machine-made, add it to `_SETTINGS.md`. That list becomes the language file for this book.
-- A humanizer skill, if one is installed, may be used for step 5 when it is made for fiction in that language. It is optional; the language file is enough. Where it and the novel's settings disagree, the settings win.
+- A humanizer skill, if one is installed, may be used for step 5: [humanizer](https://github.com/blader/humanizer) for English, [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) for Chinese. It is optional; the language file is enough. These skills are made for prose in general, so use them for the sentence-level tells and keep the fiction rules here. Where it and the novel's settings disagree, the settings win.
 
 ## What this skill leaves out
 
