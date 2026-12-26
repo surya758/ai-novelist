@@ -87,15 +87,6 @@ A dedicated humanizer skill can do the natural-language pass after a chapter is 
 
 Both are optional and installed separately. They are made for prose in general, so the novel's own settings win where the two disagree, and a character's deliberate way of speaking is left alone.
 
-## How it was tested
-
-A small test, reported as it came out. Two first chapters (a progression fantasy and a quiet family drama) were each written from the same brief with and without the skill, on the same strong model, and compared blind.
-
-- First version of the skill: the chapters written with it had no continuity errors where the plain ones had two each, but the judge slightly preferred the plain ones for pull.
-- After fixing what that showed: two judges each preferred the skill's chapter in both pairs. Every verdict was "slight", and the plain chapters again had more date, money and movement errors.
-
-That is four chapters, not proof. A first chapter also cannot show what the skill is mainly for, which is keeping facts steady across dozens of chapters.
-
 ## What it will not do for you
 
 It will not have ideas for you, and it does not make a chapter good by passing a count. It helps stop the model from breaking your story's facts and from writing in its own worn phrases. How well it works depends on the model following it, so read what you publish.
